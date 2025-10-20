@@ -1,0 +1,12 @@
+/* Tailwind CSS 基礎層 */
+@tailwind base;
+/* Tailwind CSS 組件層 */
+@tailwind components;
+/* Tailwind CSS 工具類層 */
+@tailwind utilities;
+
+/* 自定義全局樣式 */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
